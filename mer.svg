@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+  <rect width="960" height="440" fill="#0d1117" />
+  <text x="480" y="34" fill="#e6edf3" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle">MER - Sistema de Clinica Medica (Conceitual e Normalizado 3FN)</text>
+
+  
+  <rect x="30" y="75" width="200" height="120" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="2" />
+  <rect x="30" y="75" width="200" height="32" rx="8" fill="#1f6feb" />
+  <text x="130" y="96" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">PACIENTE</text>
+  <text x="42" y="126" fill="#79c0ff" font-family="monospace" font-size="12">PK paciente_id</text>
+  <text x="42" y="146" fill="#e6edf3" font-family="monospace" font-size="12">nome, cpf, telefone</text>
+  <text x="42" y="166" fill="#8b949e" font-family="monospace" font-size="11">1:N com CONSULTA</text>
+
+  
+  <rect x="730" y="75" width="200" height="120" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="2" />
+  <rect x="730" y="75" width="200" height="32" rx="8" fill="#1f6feb" />
+  <text x="830" y="96" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">MEDICO</text>
+  <text x="742" y="126" fill="#79c0ff" font-family="monospace" font-size="12">PK medico_id</text>
+  <text x="742" y="146" fill="#e6edf3" font-family="monospace" font-size="12">nome, crm, especialidade</text>
+  <text x="742" y="166" fill="#8b949e" font-family="monospace" font-size="11">1:N com CONSULTA</text>
+
+  
+  <rect x="365" y="75" width="230" height="135" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="2" />
+  <rect x="365" y="75" width="230" height="32" rx="8" fill="#1f6feb" />
+  <text x="480" y="96" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">CONSULTA</text>
+  <text x="377" y="126" fill="#79c0ff" font-family="monospace" font-size="12">PK consulta_id</text>
+  <text x="377" y="146" fill="#ffa657" font-family="monospace" font-size="12">FK paciente_id, FK medico_id</text>
+  <text x="377" y="166" fill="#e6edf3" font-family="monospace" font-size="12">data_hora, valor, status</text>
+  <text x="377" y="186" fill="#8b949e" font-family="monospace" font-size="11">1:1 com PAGAMENTO | N:N EXAME</text>
+
+  
+  <rect x="130" y="280" width="220" height="120" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="2" />
+  <rect x="130" y="280" width="220" height="32" rx="8" fill="#238636" />
+  <text x="240" y="301" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">PAGAMENTO</text>
+  <text x="142" y="331" fill="#7ee787" font-family="monospace" font-size="12">PK pagamento_id</text>
+  <text x="142" y="351" fill="#ffa657" font-family="monospace" font-size="12">FK consulta_id (UNIQUE)</text>
+  <text x="142" y="371" fill="#e6edf3" font-family="monospace" font-size="12">valor_pago, forma_pgto</text>
+
+  
+  <rect x="410" y="280" width="240" height="120" rx="8" fill="#161b22" stroke="#d29922" stroke-width="2" />
+  <rect x="410" y="280" width="240" height="32" rx="8" fill="#9e6a03" />
+  <text x="530" y="301" fill="#ffffff" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">CONSULTA_EXAME (N:N)</text>
+  <text x="422" y="331" fill="#e3b341" font-family="monospace" font-size="12">PK,FK consulta_id</text>
+  <text x="422" y="351" fill="#e3b341" font-family="monospace" font-size="12">PK,FK exame_id</text>
+  <text x="422" y="371" fill="#e6edf3" font-family="monospace" font-size="12">observacao</text>
+
+  <rect x="720" y="280" width="210" height="120" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="2" />
+  <rect x="720" y="280" width="210" height="32" rx="8" fill="#1f6feb" />
+  <text x="825" y="301" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">EXAME</text>
+  <text x="732" y="331" fill="#79c0ff" font-family="monospace" font-size="12">PK exame_id</text>
+  <text x="732" y="351" fill="#e6edf3" font-family="monospace" font-size="12">nome_exame, valor_base</text>
+
+  
+  <line x1="230" y1="135" x2="365" y2="135" stroke="#8b949e" stroke-width="2" />
+  <text x="242" y="128" fill="#e6edf3" font-family="Arial" font-size="12">1</text>
+  <text x="348" y="128" fill="#e6edf3" font-family="Arial" font-size="12">N</text>
+
+  <line x1="595" y1="135" x2="730" y2="135" stroke="#8b949e" stroke-width="2" />
+  <text x="604" y="128" fill="#e6edf3" font-family="Arial" font-size="12">N</text>
+  <text x="714" y="128" fill="#e6edf3" font-family="Arial" font-size="12">1</text>
+
+  <line x1="430" y1="210" x2="260" y2="280" stroke="#8b949e" stroke-width="2" />
+  <text x="415" y="230" fill="#e6edf3" font-family="Arial" font-size="12">1</text>
+  <text x="272" y="272" fill="#e6edf3" font-family="Arial" font-size="12">1</text>
+
+  <line x1="505" y1="210" x2="525" y2="280" stroke="#8b949e" stroke-width="2" />
+  <line x1="650" y1="340" x2="720" y2="340" stroke="#8b949e" stroke-width="2" />
+</svg>
