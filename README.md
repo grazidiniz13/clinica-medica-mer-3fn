@@ -14,7 +14,7 @@
   - **Consulta (1:1) Pagamento:** cada consulta possui seu registro de pagamento vinculado.
   - **Consulta (N:N) Exame:** uma consulta pode solicitar vários exames e um exame pode aparecer em várias consultas (resolvido no modelo lógico pela tabela associativa `consulta_exames`).
 
-Diagrama disponível em `mer/diagrama_mer.svg`:
+Diagrama disponível em `tabela-mer.png`:
 
 ```text
 [PACIENTE] (1) ──────< (N) [CONSULTA] (N) >────── (1) [MEDICO]
